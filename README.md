@@ -5,7 +5,8 @@
 A small Mac menu bar app. It draws green lines on your screen around the part that OBS records, so you can see where the
 recording area starts and ends. The lines are just outside that part, so they are not in your video.
 
-Built with Claude Code by [Vasko](https://www.youtube.com/@vaskodev).
+Built with Claude Code by [Vasko](https://www.youtube.com/@vaskodev). The whole story is in the video:
+[Claude Built Me a Mac App in 48 Seconds](https://youtu.be/USPqmhzDp6c).
 
 ## What it does
 
